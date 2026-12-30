@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Improved
+
+- **Settle responds right away** — The Settle animation now starts when you click, instead of after the server answers. If the settle fails, the thread comes back to its place with the usual message.
+
 ## [0.3.30] - 2026-12-27
 
 ### Changed
